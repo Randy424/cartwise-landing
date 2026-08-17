@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartWise — Know before you buy</title>
+  <meta name="description" content="CartWise compares prices across stores in real time so you never overpay. Join the waitlist for early access." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦉</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="brand-owl" aria-hidden="true">🦉</span>
+        <span class="brand-name">CartWise</span>
+      </div>
+      <a class="nav-cta" href="#waitlist">Get early access</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Know before you buy.</h1>
+        <p class="subhead">
+          CartWise scans your list and finds the best prices across stores —
+          so every trip saves you money, automatically.
+        </p>
+        <form id="waitlist-form" class="waitlist-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label class="sr-only" for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          />
+          <button type="submit">Join the waitlist</button>
+        </form>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <p class="microcopy">Free to join. No spam — just a note when we launch.</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="features-inner">
+        <div class="feature">
+          <div class="feature-icon">🛒</div>
+          <h3>Build your list</h3>
+          <p>Add items the way you already shop — by name, by scan, or by photo.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔍</div>
+          <h3>Compare instantly</h3>
+          <p>CartWise checks prices across nearby stores and online retailers in seconds.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💰</div>
+          <h3>Save automatically</h3>
+          <p>See exactly where to buy — and how much you're saving — before you check out.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist">
+      <div class="waitlist-inner">
+        <h2>Be first to try CartWise</h2>
+        <p>We're putting the finishing touches on the app. Join the waitlist and we'll let you know the moment it's ready.</p>
+        <form class="waitlist-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label class="sr-only" for="email-2">Email address</label>
+          <input id="email-2" name="email" type="email" placeholder="you@example.com" required />
+          <button type="submit">Join the waitlist</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 CartWise</span>
+      <span class="footer-owl" aria-hidden="true">🦉</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
